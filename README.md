@@ -13,7 +13,7 @@ A base utilizada (`tvic_ods_mkt_shre_mvel_ddd_1_1.txt`) é um recorte desse pain
 
 ## Enunciado do teste de ciência de dados
 
-**Título:** Teste de Ciência de Dados — Predição de marketing share
+**Título:** Predição de marketing share
 
 **Dicionário de dados:**
 
