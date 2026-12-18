@@ -11,15 +11,9 @@ A base utilizada (`tvic_ods_mkt_shre_mvel_ddd_1_1.txt`) é um recorte desse pain
 
 ---
 
-## Enunciado original do teste (data_science_test.pdf)
-
-> Este documento substitui o PDF do teste, que será apagado. O conteúdo abaixo é o que dele importa.
+## Enunciado do teste de ciência de dados
 
 **Título:** Teste de Ciência de Dados — Predição de marketing share
-
-**Informações sobre a base:**
-- BASE: informações públicas com dados de parque (quantidade de acessos)
-- PERÍODO: 02/2021 a 11/2023
 
 **Dicionário de dados:**
 
@@ -35,14 +29,6 @@ A base utilizada (`tvic_ods_mkt_shre_mvel_ddd_1_1.txt`) é um recorte desse pain
 
 **Tarefa:** analisar e prever o market share da Vivo nos próximos 3 meses, com a técnica e a linguagem de preferência. Insights adicionais relevantes para o negócio são bem-vindos, pois o market share orienta onde a empresa deve olhar e atuar.
 
-**Entregáveis exigidos:**
-- Código-fonte (preferencialmente Python, Scala ou R)
-- Relatório explicativo em documento ou apresentação
-
-**Observações do teste:**
-- Documentar o código de maneira clara
-- Justificar todas as decisões tomadas no processo
-
 ---
 
 ## Arquivos do projeto
@@ -52,7 +38,7 @@ A base utilizada (`tvic_ods_mkt_shre_mvel_ddd_1_1.txt`) é um recorte desse pain
 | `tvic_ods_mkt_shre_mvel_ddd_1_1.txt` | Base de dados (CSV com `sep=';'`, encoding `latin-1`) |
 | `predição_marketing_share.ipynb` | Análise exploratória e insights estratégicos (3 questões de negócio) |
 | `modelo_previsao_market_share.ipynb` | Modelagem e previsão do share da Vivo para 3 meses |
-| `README.md` | Este documento (inclui o conteúdo do PDF original do teste, já apagado) |
+| `README.md` | Este documento: origem dos dados, enunciado do teste, insights e modelagem |
 
 **Como carregar a base:**
 ```python
